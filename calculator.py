@@ -14,6 +14,6 @@ def divide(a, b):
 
 def sum_range(n):
     total = 0
-    for i in range(1, n + 1):
+    for i in range(1, n):
         total += i
     return total
