@@ -17,3 +17,6 @@ def sum_range(n):
     for i in range(1, n + 1):
         total += i
     return total
+
+def calculate(expression):
+    return eval(expression)
